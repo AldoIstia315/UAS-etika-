@@ -1,0 +1,63 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    margin: 20px;
+    background-color: #860668; 
+    color: #FFD700; 
+}
+
+.table thead th {
+  background-color: red;
+  color: #FFD700;
+}
+
+footer {
+    background-color: #b10fa6;
+    padding: 10px; 
+    text-align: center;
+    margin-top: 20px;
+    color: #FFD700; 
+}
+
+
+.navbar {
+    background-color: yellow;
+}
+
+
+.navbar .nav-link {
+    color: #6A0DAD;
+}
+
+
+header h1 {
+    color: #FFD700;
+}
+
+
+aside {
+    background-color: #FF4500; 
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(200, 224, 66, 0.1);
+}
+
+aside h3,
+aside p,
+aside a {
+    color: #FFD700; 
+}
+
+aside a {
+    text-decoration: none;
+}
+
+aside ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+aside li {
+    margin-bottom: 5px;
+}
+
